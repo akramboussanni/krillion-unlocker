@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Krillion Unlocker",
+  "version": "1.0.0",
+  "description": "Unlocks every Krillion buddy by giving you a 150-day streak.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://krillion.io/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://krillion.io/*"],
+      "js": ["unlock.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "Krillion Unlocker",
+    "default_popup": "popup.html"
+  }
+}
