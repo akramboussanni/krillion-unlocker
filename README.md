@@ -6,9 +6,13 @@ Your real games, scores and stats are left as they are. Nothing is sent to Krill
 
 ## Install
 
-1. Download or clone this repo.
-2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and pick this folder.
+1. Download `krillion-unlocker.zip` from the [latest release](https://github.com/akramboussanni/krillion-unlocker/releases/latest).
+2. Unzip it. You'll get a `krillion-unlocker` folder. Keep it somewhere it won't be deleted, since Chrome loads the extension from it.
+3. Open `chrome://extensions` and turn on **Developer mode** (top right).
+4. Click **Load unpacked** and pick the `krillion-unlocker` folder.
+5. Open [krillion.io](https://krillion.io). Every buddy is unlocked.
+
+To update, download the new zip, replace the folder's contents, and click the reload arrow on the extension in `chrome://extensions`.
 
 ## Use
 
